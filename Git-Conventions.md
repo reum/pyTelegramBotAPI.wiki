@@ -49,6 +49,8 @@ Fix #1 https authentication error in cve_download()
 
 팀장님의 Repo에서도 CI를 Merge 하기 전에 별도로 작업을 진행하지만 아래 링크를 참조해서 CI 해주시면 감사하겠습니다.
 
+여기서는 [Travis-CI](https://travis-ci.org/) 를 사용합니다. 해당 내용을 참고해 주세요^^ 무료니깐 맘껏 쓰셔도 됩니다.
+
 ## issue
 
 1. 이슈는 누구나 생성할 수 있습니다.
