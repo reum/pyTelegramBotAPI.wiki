@@ -3,6 +3,8 @@ Git 사용에 대한 대략적인 규칙에 대해서 정의합니다.
 
 Remote repo에 commit, pull request, issue 등 Github이나 Git 에서 프로젝트 진행 시 사용하는 방법에 대해서 참고해 주세요.
 
+### 수정 기록
+2016. 11. 22 v1.2 각자의 repository 에 대해서 fork->pull req 방식에서 모두 팀장님의 repo에서 작업하는 방식으로 수정
 
 # 분류
 
@@ -41,11 +43,7 @@ Fix #1 https authentication error in cve_download()
 
 ## pull request
 
-각자의 Repo에서 팀장님의 Repo로 pull request를 보내실 때에 pull request comment들이 존재합니다.
-
-이 부분은 각 개발자 분들이 자유롭게 쓰시고 보내주시면 되지만 다른 사람이 쉽게 읽을 수 있게 해주세요.
-
-또한 pull request를 보내기 전에 본인의 Repository 에서 CI를 마쳐주신 다음에 보내주세요.
+각자 개발한 내용이 담긴 branch 인 dev-* 브랜치에서 dev 브랜치로 pull request를 날려주세요.
 
 팀장님의 Repo에서도 CI를 Merge 하기 전에 별도로 작업을 진행하지만 아래 링크를 참조해서 CI 해주시면 감사하겠습니다.
 
