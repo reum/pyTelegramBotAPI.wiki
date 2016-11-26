@@ -46,6 +46,8 @@ Fix #1 https authentication error in cve_download()
 ### Naming conventions
 - 개발 관련 브랜치는 모두 dev, 이 중 특정 기능을 개발하는 branch 라면 dev-*(이름)으로
 
+### branch structure
+무룩
 
 ## pull request
 
