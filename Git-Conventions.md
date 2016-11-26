@@ -41,6 +41,12 @@ Delete deprecated function <- 불필요한 기능을 삭제하는 경우
 Fix #1 https authentication error in cve_download()
 ```
 
+## branch
+
+### Naming conventions
+- 개발 관련 브랜치는 모두 dev, 이 중 특정 기능을 개발하는 branch 라면 dev-*(이름)으로
+
+
 ## pull request
 
 각자 개발한 내용이 담긴 branch 인 dev-* 브랜치에서 dev 브랜치로 pull request를 날려주세요.
