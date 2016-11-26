@@ -1,4 +1,4 @@
-[![asciicast](https://asciinema.org/a/85019.png)](https://asciinema.org/a/85019)
+<script type="text/javascript" src="https://asciinema.org/a/85019.js" id="asciicast-85019" async></script>
 
 ## 1. 스터디룸 리스트 출력
 학술정보원에 있는 스터디룸의 예약 여부를 리스트로 출력해주는 기능이다.
