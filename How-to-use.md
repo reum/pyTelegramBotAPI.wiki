@@ -1,5 +1,3 @@
-<a href="https://asciinema.org/a/85019" target="_blank"><img src="https://asciinema.org/a/85019.png" width="734"/></a>
-
 ## 1. 스터디룸 리스트 출력
 학술정보원에 있는 스터디룸의 예약 여부를 리스트로 출력해주는 기능이다.
 학술정보원 사이트에서 예약 여부를 확인할 시 스터디룸의 예약 상태를 일일이 확인해야하는 번거로움을 줄여준다.
