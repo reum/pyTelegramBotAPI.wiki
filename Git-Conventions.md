@@ -6,11 +6,11 @@ Remote repo에 commit, pull request, issue 등 Github이나 Git 에서 프로젝
 ### 수정 기록
 2016. 11. 22 v1.2 각자의 repository 에 대해서 fork->pull req 방식에서 모두 팀장님의 repo에서 작업하는 방식으로 수정
 
-# 분류
+## 분류
 
-## commit
+### commit
 
-### 기본 
+#### 기본 
 1. 모든 소스코드의 커밋 메시지 길이는 50자 이하로 왠만하면 해주세요. (어쩔 수 없는 경우에는..)
 
 2. 반드시 첫 문자는 대문자로 해주세요.
@@ -41,15 +41,15 @@ Delete deprecated function <- 불필요한 기능을 삭제하는 경우
 Fix #1 https authentication error in cve_download()
 ```
 
-## branch
+### branch
 
-### Naming conventions
+#### Naming conventions
 - 개발 관련 브랜치는 모두 dev, 이 중 특정 기능을 개발하는 branch 라면 dev-*(이름)으로
 
-### branch structure
+#### branch structure
 무룩
 
-## pull request
+### pull request
 
 각자 개발한 내용이 담긴 branch 인 dev-* 브랜치에서 dev 브랜치로 pull request를 날려주세요.
 
@@ -57,7 +57,7 @@ Fix #1 https authentication error in cve_download()
 
 여기서는 [Travis-CI](https://travis-ci.org/) 를 사용합니다. 해당 내용을 참고해 주세요^^ 무료니깐 맘껏 쓰셔도 됩니다.
 
-## issue
+### issue
 
 1. 이슈는 누구나 생성할 수 있습니다.
 2. 이슈를 생성할 때 담당자를 지정해주세요.
