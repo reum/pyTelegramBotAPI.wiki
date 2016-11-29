@@ -43,7 +43,32 @@
 - Final merge를 하고 프로젝트를 종료한다.
 
 ## 4. 수행 과정 요약
-### 여기에 항목 이름 쓰고
-이렇게 내용 작성
+### Branch
+<img width="1000" alt="2016-11-29 5 51 35" src="https://cloud.githubusercontent.com/assets/14085555/20702986/4843f8f2-b65d-11e6-97ae-300a43e21810.png">
+ - Dev 브랜치 생성
+
+<img width="1012" alt="2016-11-29 5 51 43" src="https://cloud.githubusercontent.com/assets/14085555/20702987/4845a526-b65d-11e6-985e-448df793b8b6.png">
+ - 각자 작업할 브랜치 생성
+ - 각자 맡은 기능 구현은 본인의 브랜치 에서 작업했습니다.
+
+<img width="993" alt="2016-11-29 5 51 51" src="https://cloud.githubusercontent.com/assets/14085555/20702988/48676a76-b65d-11e6-89dd-5400940456f5.png">
+ - 각 작업이 완료될 때 마다 dev 브랜치에 merge.
+
+<img width="985" alt="2016-11-29 5 53 59" src="https://cloud.githubusercontent.com/assets/14085555/20702989/4868e608-b65d-11e6-8a8b-f11a51db862f.png">
+ - 버그가 발견될 경우 다시 각자의 브랜치를 추가하여 코드 작업 후 dev 브랜치에 merge
+
+<img width="990" alt="2016-11-29 5 54 05" src="https://cloud.githubusercontent.com/assets/14085555/20702990/48841fc2-b65d-11e6-9527-a614e81dab13.png">
+ - 기능이 완성될 경우 dev 브랜치에 merge
+ - 최종 dev 브랜치를 master 브랜치에 merge
 
 git branch <그림>
+
+## 5. 통계
+프로젝트 기간(~ 11월 29일 오후 6시까지 작업한 내역 기준) 중…
+ - 총 커밋한 횟수 : 98회 (모든 브랜치 포함, 머지 커밋 제외)
+ - 총 변경된 파일 : 21개
+ - 총 변경된 라인 : 약 1833개 라인 추가 / 약 587개 라인 제거
+ - 생성된 브랜치 개수 : 12개
+ - 생성된 이슈 개수 : 12건
+ - 요청된 풀 리퀘스트 개수 : 22건
+  - 총 Merge 횟수 : 16회
