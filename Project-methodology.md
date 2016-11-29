@@ -1,7 +1,8 @@
 ## 1. 일정
 
 프로젝트의 일정은 다음과 같다: 
-<img width="859" alt="table" src="https://cloud.githubusercontent.com/assets/20029012/20703848/a6694358-b660-11e6-9b8b-69359e58512e.png">
+<img width="860" alt="table" src="https://cloud.githubusercontent.com/assets/20029012/20705965/6c17fc8c-b668-11e6-9936-cd64ed83eb10.png">
+
 
 #### 계획수립
  - 주제 및 기능 선정
