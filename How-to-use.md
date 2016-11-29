@@ -9,6 +9,7 @@
    2. /newbot
    3. botname (예 : OSSBeemo)
    4. botnamebot (예 : OSSBeemoBot)
+  - http://bakyeono.net/post/2015-08-24-using-telegram-bot-api.html 참고
  - python 2.7
 
 # Installation
