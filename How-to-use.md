@@ -4,6 +4,7 @@
 
 # Requirements
 1. Telegram Bot API-Token
+
 API-Token 토큰 발급받는 방법: (텔레그램 계정 필요)
  - https://telegram.me/botfather 접속 후 2, 3, 4 차례대로 입력
  - /newbot
