@@ -11,6 +11,7 @@ API-Token 토큰 발급받는 방법: (텔레그램 계정 필요)
  - botname (예 : OSSBeemo)
  - botnamebot (예 : OSSBeemoBot)
  - http://bakyeono.net/post/2015-08-24-using-telegram-bot-api.html 참고
+
 2. python 2.7
 
 # Installation
