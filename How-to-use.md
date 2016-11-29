@@ -17,7 +17,8 @@
 
 # Examples
  - /examples/sejong/server.py : telebot.sejong의 기능을 이용한 텔레그램 봇 서버 예제 (텔레그램 봇 API-Token 필요)
-  - API-TOKEN 값을 설정해주세요
+  - API-TOKEN 값을 설정해주세요 
+  `API_TOKEN = "<API-KEY>"`
  - /examples/sejong/test.py : telebot.sejong 기능 테스트
  - /examples/sejong/IU_playlist.json : server.py에서 사용되는 파일
 
@@ -25,7 +26,8 @@
 ## 1. 스터디룸 리스트 출력
 학술정보원에 있는 스터디룸의 예약 여부를 리스트로 출력해주는 기능이다.
 학술정보원 사이트에서 예약 여부를 확인할 시 스터디룸의 예약 상태를 일일이 확인해야하는 번거로움을 줄여준다.
-#### 사용방법:
+#### 사용방법: 
+#### 예시: /sroom 2016 11 29 13~15
 
 ## 2. 보안관련뉴스피드
 정보보안에 관심있는 학생들을 위해 이슈기사와 최근인기기사를 알려주는 기능이다.
