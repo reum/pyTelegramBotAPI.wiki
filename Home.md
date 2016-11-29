@@ -1,4 +1,4 @@
-세종대학교에 특화된 pyTelegramBotAPI 위키에 오신 것을 환영합니다!
+<b>세종대학교에 특화된 pyTelegramBotAPI</b> 위키에 오신 것을 환영합니다!
 
 ### 소개
 세종대학교에 특화되어 Python 환경에서 제공하는 TelegramBot 에 대한 위키 페이지 입니다.
