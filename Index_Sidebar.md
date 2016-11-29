@@ -3,7 +3,7 @@
 
 ----
 
-* [[How to use]]
+* [[Getting Started]]
    * [[Demonstrations]]
 
 ----
