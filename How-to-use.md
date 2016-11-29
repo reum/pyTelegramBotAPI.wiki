@@ -3,16 +3,16 @@
  2. 명령어 /help 를 입력하세요
 
 # Requirements
-1. Telegram Bot API-Token
+- Telegram Bot API-Token
 
 API-Token 토큰 발급받는 방법: (텔레그램 계정 필요)
- - https://telegram.me/botfather 접속 후 2, 3, 4 차례대로 입력
- - /newbot
- - botname (예 : OSSBeemo)
- - botnamebot (예 : OSSBeemoBot)
- - http://bakyeono.net/post/2015-08-24-using-telegram-bot-api.html 참고
+ 1. https://telegram.me/botfather 접속 후 2, 3, 4 차례대로 입력
+ 2. /newbot
+ 3. botname (예 : OSSBeemo)
+ 4. botnamebot (예 : OSSBeemoBot)
+ 5. http://bakyeono.net/post/2015-08-24-using-telegram-bot-api.html 참고
 
-2. python 2.7
+- python 2.7
 
 # Installation
  - python setup.py install
