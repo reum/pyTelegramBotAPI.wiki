@@ -1,7 +1,6 @@
 # pyTelegramBotAPI
- - 이 프로젝트(eternnoir/pyTelegramBotAPI
-)는 Telegram 메신저가 공식적으로 제공하는 Bot API를 Python에서 사용이 가능하도록 거의 모든 기능을 Wrapping 해둔 프로젝트입니다.
- - Telegram이 제공하는 기능이 매우 많아서 이 문서에는 pyTelegramBotAPI for sejong 에서 실질적으로 사용하는 일부 기능만 정리했습니다.
+ - 이 프로젝트(eternnoir/pyTelegramBotAPI)는 Telegram 메신저가 공식적으로 제공하는 Bot API를 Python에서 사용이 가능하도록 거의 모든 기능을 Wrapping 해둔 프로젝트입니다.
+ - Telegram이 제공하는 기능이 매우 많아서 이 문서에는 pyTelegramBotAPI for sejong 에서 사용하는 기능만 정리했습니다.
 
 (우리가 사용하는 API들을 여기에 정리하고, 그에 대한 설명을 적어주세요)
 
