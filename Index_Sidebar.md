@@ -1,8 +1,12 @@
 * [[Home]]
     * [[Project]]
 
+----
+
 * [[Getting Started]]
 * [[How to use]]
+
+----
 
 * Developments
     * [[Code Analysis]]
