@@ -1,5 +1,5 @@
 * [[Home]]
-    * [[Project]]
+    * [[Project methodology]]
 
 ----
 
