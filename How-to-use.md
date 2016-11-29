@@ -2,13 +2,13 @@
  1. 텔레그램에서 친구 @OSSBeemoBot 를 추가하세요!
  2. 명령어 /help 를 입력하세요
 
-# Requirement
+# Requirements
  - API-Token : 텔레그램 봇의 API 토큰이 필요합니다.
-  - API-Token 토큰 발급받는 방법 (텔레그램 계정 필요)
-   1. https://telegram.me/botfather 접속 후 2, 3, 4 차례대로 입력
-   2. /newbot
-   3. botname (예 : OSSBeemo)
-   4. botnamebot (예 : OSSBeemoBot)
+  - API-Token 토큰 발급받는 방법: (텔레그램 계정 필요)
+1. https://telegram.me/botfather 접속 후 2, 3, 4 차례대로 입력
+2. /newbot
+3. botname (예 : OSSBeemo)
+4. botnamebot (예 : OSSBeemoBot)
   - http://bakyeono.net/post/2015-08-24-using-telegram-bot-api.html 참고
  - python 2.7
 
