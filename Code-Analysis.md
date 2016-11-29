@@ -31,5 +31,7 @@
   - 예를 들어 /cve 를 전달받으면 get_cve_num(message) 에서 해당 메시지를 처리한다.
 
  * types.KeyboardButton(u'/이슈기사')
-  - 
+  - "이슈기사" 옵션을 선택할 수 있는 버튼을 생성한다.
+
  * types.ReplyKeyboardMarkup()
+  - 옵션 선택에 쓰이는 버튼을 위한 함수.
