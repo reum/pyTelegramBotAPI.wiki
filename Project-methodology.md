@@ -37,6 +37,7 @@
 
 - 프로젝트 수행을 위해 dev라는 branch를 생성하고, dev에서 각 기능에 대한 "dev-<기능명>"식의 sub-branch에서 개발 진행.
 - 기능구현이 완료되면 test.py를 사용하여 코드 테스트를 하고, 아무 이상 없으면 dev branch에 pull-request를 한다. 코드리뷰를 하고 이상이 없으면 merge한다.
+<img width="774" alt="comments" src="https://cloud.githubusercontent.com/assets/20029012/20706139/23f92dee-b669-11e6-86ce-2c4af3ec75e5.png">
 - 모든 기능구현이 완료되면 dev branch에서 API를 활용한 테스트봇(BeemoBot) 코드 server.py를 작성한다.
 - server.py가 완성되면 모든 기능을 테스트하고 dev branch에서 master branch로 pull-request를 한다.
 - Final merge를 하고 프로젝트를 종료한다.
