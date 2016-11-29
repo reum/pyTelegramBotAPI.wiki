@@ -2,10 +2,12 @@
 
 ----
 
+* [[Getting Started]]
+* [[How to use]]
 * [[Code Analysis]]
-* [[Git Conventions]]
-    * [[Branch CI Status]]
+
 
 ----
 
-* [[How to use]]
+* [[Git Conventions]]
+    * [[Branch CI Status]]
