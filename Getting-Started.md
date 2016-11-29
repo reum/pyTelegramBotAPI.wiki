@@ -1,4 +1,5 @@
 # Demo
+See how it works!
  1. 텔레그램에서 친구 @OSSBeemoBot 를 추가하세요!
  2. 명령어 /help 를 입력하세요
 
