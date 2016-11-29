@@ -1,5 +1,20 @@
 ## 1. 일정
+
+프로젝트의 일정은 다음과 같다: 
 <img width="859" alt="table" src="https://cloud.githubusercontent.com/assets/20029012/20703848/a6694358-b660-11e6-9b8b-69359e58512e.png">
+
+계획수립
+ - 주제 및 기능 선정
+ - 기능 우선순위 선정
+ - 역할분담
+
+분석
+ - pyTelegramBotAPI 테스트를 통한 분석
+
+개발 및 테스트
+ - 각자 맡은 기능의 메소드 구현
+ - test.py로 테스트
+ - API를 활용한 예제 봇 제작 (server.py)
 
 ## 2. 역할분담
 
