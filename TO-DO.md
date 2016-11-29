@@ -1,1 +1,3 @@
-TODO of pyTelegramBotAPI
+/ 세종사회봉사 푸쉬 알림
+/ 에러 핸들러 구현
+/ 유체크 알림 추가
