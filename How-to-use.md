@@ -17,6 +17,7 @@
 
 # Examples
  - /examples/sejong/server.py : telebot.sejong의 기능을 이용한 텔레그램 봇 서버 예제 (텔레그램 봇 API-Token 필요)
+  - API-TOKEN 값을 설정해주세요
  - /examples/sejong/test.py : telebot.sejong 기능 테스트
  - /examples/sejong/IU_playlist.json : server.py에서 사용되는 파일
 
