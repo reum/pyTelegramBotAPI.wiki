@@ -29,6 +29,10 @@
 6. "우산 챙기렴" 기능 - 임다은
 7. Easteregg - 현성원
 
-## 3. 수행 과정
+## 3. 수행 방법
+
+- 프로젝트 수행을 위해 dev라는 branch를 생성하고, dev에서 각 기능에 대한 "dev-<기능명>"식의 sub-branch에서 개발 진행.
+- 기능 구현이 완료되면 test.py를 사용하여 코드 테스트를 하고, 아무 이상 없으면 dev branch에 pull-request를 한다.
+
 ( 써야하는 내용: 각 기능마다 따로 branch 만들어서 했다는 내용 , test.py 테스트 , server.py작성 )
 git branch <그림>
