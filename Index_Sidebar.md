@@ -5,7 +5,7 @@
 
 * [[Getting Started]]
 * [[How to use]]
-
+   * [[Demo]]
 ----
 
 * Developments
