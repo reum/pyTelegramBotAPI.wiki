@@ -21,7 +21,7 @@ API-Token 토큰 발급받는 방법: (텔레그램 계정 필요)
  - /examples/sejong/server.py : telebot.sejong의 기능을 이용한 텔레그램 봇 서버 예제 (텔레그램 봇 API-Token 필요)
   - API-TOKEN 값을 설정해주세요 
   `API_TOKEN = "<API-KEY>"`
- - /examples/sejong/test.py : telebot.sejong 기능 테스트
+ - /examples/sejong/test.py : telebot.sejong 기능 테스트 파일
  - /examples/sejong/IU_playlist.json : server.py에서 사용되는 파일
 
 # Commands
@@ -31,7 +31,7 @@ API-Token 토큰 발급받는 방법: (텔레그램 계정 필요)
 #### 사용방법: /sroom \<year\> \<month\> \<day\> \<time_range\>
 #### 예시: /sroom 2016 11 29 13~15
 
-### 2. 보안관련뉴스피드
+### 2. 정보보안 뉴스피드
 정보보안에 관심있는 학생들을 위해 이슈기사와 최근인기기사를 알려주는 기능이다.
 뉴스기사는 '데일리시큐'에서 가져온다.
 #### 사용방법: /news
