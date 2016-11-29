@@ -34,5 +34,9 @@
 - 프로젝트 수행을 위해 dev라는 branch를 생성하고, dev에서 각 기능에 대한 "dev-<기능명>"식의 sub-branch에서 개발 진행.
 - 기능 구현이 완료되면 test.py를 사용하여 코드 테스트를 하고, 아무 이상 없으면 dev branch에 pull-request를 한다.
 
+## 4. 수행 과정 요약
+### 여기에 항목 이름 쓰고
+이렇게 내용 작성
+
 ( 써야하는 내용: 각 기능마다 따로 branch 만들어서 했다는 내용 , test.py 테스트 , server.py작성 )
 git branch <그림>
