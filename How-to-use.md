@@ -23,6 +23,11 @@
  - /examples/sejong/test.py : telebot.sejong 기능 테스트 파일
  - /examples/sejong/IU_playlist.json : server.py에서 사용되는 파일
 
+# Directory
+ - 원본 프로젝트에서 추가된 기능이 있는 디렉터리 입니다.
+ - /telebot/sejong/* : telebot.sejong의 기능이 정의된 파일들.
+ - /examples/sejong/* : telebot.sejong 을 이용한 예제들.
+
 # Commands
 ### 1. 스터디룸 리스트 출력
 학술정보원에 있는 스터디룸의 예약 여부를 리스트로 출력해주는 기능이다.
