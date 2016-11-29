@@ -1,6 +1,16 @@
-#How to use
-텔레그램에서 친구 @OSSBeemoBot 를 추가하세요!
+# Demo
+ 1. 텔레그램에서 친구 @OSSBeemoBot 를 추가하세요!
+ 2. 명령어 /help 를 입력하세요
 
+# Installation
+ - python setup.py install
+
+# Examples
+ - /examples/sejong/server.py : telebot.sejong의 기능을 이용한 텔레그램 봇 서버 예제 (텔레그램 봇 API-Token 필요)
+ - /examples/sejong/test.py : telebot.sejong 기능 테스트
+ - /examples/sejong/IU_playlist.json : server.py에서 사용되는 파일
+
+# Commands
 ## 1. 스터디룸 리스트 출력
 학술정보원에 있는 스터디룸의 예약 여부를 리스트로 출력해주는 기능이다.
 학술정보원 사이트에서 예약 여부를 확인할 시 스터디룸의 예약 상태를 일일이 확인해야하는 번거로움을 줄여준다.
