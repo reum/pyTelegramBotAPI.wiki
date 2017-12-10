@@ -1,1 +1,1 @@
-pyTelegramBotAPI for Sejong University Department of Computer and Information Security
+pyTelegramBotAPI for Sejong University, Department of Computer and Information Security
